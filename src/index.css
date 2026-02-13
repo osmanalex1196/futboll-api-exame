@@ -1,0 +1,73 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Fondo principal */
+body {
+  min-height: 100vh;
+  margin: 0;
+
+  /* Fondo tipo estadio SIN depender de imagen */
+  background: radial-gradient(circle at top, #0c3b2e 0%, #041b14 60%, #000 100%);
+  color: #fff;
+}
+
+
+/* Contenedor general */
+.app-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Tarjetas */
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  border-radius: 18px;
+  padding: 16px;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+/* Inputs */
+input {
+  background: rgba(255,255,255,0.15);
+  border: none;
+  color: white;
+}
+
+input::placeholder {
+  color: #ccc;
+}
+
+input:focus {
+  outline: 2px solid #00ff87;
+}
+
+/* Botones */
+button {
+  background: #00ff87;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #00cc6a;
+}
+
+/* Links */
+a {
+  color: #00ff87;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
