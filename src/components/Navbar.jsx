@@ -23,7 +23,7 @@ export default function Navbar() {
           textDecoration: "none",
         }}
       >
-        ⚽ Matchday Hub
+        ⚽ Marcador por Osman Ochoa
       </Link>
 
       <div style={{ marginLeft: "auto", display: "flex", gap: 12 }}>

@@ -98,7 +98,7 @@ export default function Compare() {
     <div style={{ padding: 12, display: "grid", gap: 12 }}>
       <div style={{ fontWeight: 900, fontSize: 18 }}>Comparador de equipos</div>
       <p style={{ marginTop: -6, opacity: 0.7 }}>
-        Esto hace que tu app no parezca copia: feature nuevo + layout nuevo.
+        Compara los partidos que disputan...
       </p>
 
       <ErrorState message={error} />

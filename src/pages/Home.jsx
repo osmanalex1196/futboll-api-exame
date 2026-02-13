@@ -52,7 +52,7 @@ export default function Home() {
       <div className="card">
         <div style={{ fontWeight: 900, fontSize: 18 }}>Busca equipos</div>
         <p style={{ marginTop: 6, opacity: 0.85 }}>
-          Es un Hub de partidos + favoritos + comparador (no solo “buscar y ver detalles”).
+          Busca tu equipo o encuentros que prefieras..
         </p>
         <input
           value={q}
